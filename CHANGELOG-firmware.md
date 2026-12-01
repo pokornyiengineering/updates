@@ -1,3 +1,14 @@
+## v3.3.1 — 2026-12-01
+
+*LMPH only.*
+
+### Fixes
+
+* **LMPH button brightness can be set on the wheel again (hold button 6, turn encoder 1).**
+* **LMPH button LEDs no longer stay dark after a settings save.**
+
+
+
 ## v3.3.0 — 2026-10-09
 
 ### New features

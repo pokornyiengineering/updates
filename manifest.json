@@ -425,11 +425,17 @@
     ]
   },
   "PE LMPH": {
-    "bin": "LMPH/FW_SimEngine_v3.3.0_LMPH.bin",
-    "commit": "2543f010d725355243fc4377cb41da460f6829eb",
-    "notes": "First release for the MCP ButtonBox16. Inputs no longer stop on long USB cables while the LEDs keep working, and the MCP MultiBox, HYP-R and TGR-H LED current is limited.",
-    "version": "3.3.0",
+    "bin": "LMPH/FW_SimEngine_v3.3.1_LMPH.bin",
+    "commit": "edfb4f102718c95ea8be8a16ae695e1224ecc809",
+    "notes": "Button brightness can be set on the wheel again (hold button 6, turn encoder 1), and the button LEDs no longer stay dark after a settings save.",
+    "version": "3.3.1",
     "versions": [
+      {
+        "bin": "LMPH/FW_SimEngine_v3.3.1_LMPH.bin",
+        "commit": "edfb4f102718c95ea8be8a16ae695e1224ecc809",
+        "notes": "Button brightness can be set on the wheel again (hold button 6, turn encoder 1), and the button LEDs no longer stay dark after a settings save.",
+        "version": "3.3.1"
+      },
       {
         "bin": "LMPH/FW_SimEngine_v3.3.0_LMPH.bin",
         "commit": "2543f010d725355243fc4377cb41da460f6829eb",
