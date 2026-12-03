@@ -1,8 +1,14 @@
 {
-  "version": "1.3.18",
-  "url": "Plugin/SimEngineSetup-1.3.18.exe",
-  "notes": "A multi-link on the HYP-R's rotaries lights their own rings.",
+  "version": "2.0.5",
+  "url": "Plugin/SimEngineSetup-2.0.5.exe",
+  "notes": "A full redesign: every PE device on one SimEngine page, a Cockpit that lights them as one, night mode, an Updates page and the new PE SimEngine Dash Modular.",
   "versions": [
+    {
+      "version": "2.0.5",
+      "url": "Plugin/SimEngineSetup-2.0.5.exe",
+      "notes": "A full redesign: every PE device on one SimEngine page, a Cockpit that lights them as one, night mode, an Updates page and the new PE SimEngine Dash Modular.",
+      "commit": "3668e6369198771371b570377851697325eb93d5"
+    },
     {
       "version": "1.3.18",
       "url": "Plugin/SimEngineSetup-1.3.18.exe",

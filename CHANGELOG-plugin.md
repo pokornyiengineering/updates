@@ -1,3 +1,52 @@
+## v2.0.5 — 2026-12-03
+
+With so many features and settings in the plugin now, we felt the time had come to make the interface friendlier.
+SimEngine 2.0 is a full redesign: every Pokornyi Engineering device now lives on one SimEngine page, with a Cockpit
+that lights them all as one.
+
+### Redesigned interface
+
+- **One SimEngine page for every PE device**, in SimHub's left menu: your devices, the Cockpit, Updates and Send
+  feedback in one list.
+- **Each device has Controls, Multi-links, Live, Lights, Dash and Device tabs.** Click a part of the wheel and its
+  settings open beside it.
+- **Rename, reorder and remove devices** from the list, and add new ones with Add a product.
+- **The device header** shows the connection and firmware, and Find flashes the device's LEDs.
+- **The Device tab** holds firmware, health, backup and Start over in one place.
+- **Questions and messages open inside the page** instead of pop-up windows.
+- **The pages fill wide windows** and follow SimHub's accent color.
+
+### New features
+
+- **Cockpit**: place your devices where they sit, and play idle, engine start and the pit limiter across all of them
+  as one.
+- **Cockpit theme**: light every device in one theme, or make your own with up to 8 colors.
+- **Night mode** dims every PE device with one switch, follows SimHub's Day / Night, and can go on a button.
+- **13 new animations**, including Ripple, Twinkle, Scanner, Start lights and Rev sweep, timed with Speed and
+  Pause sliders.
+- **Updates page**: plugin and firmware updates in one place, with Update all, older versions and beta versions.
+- **Advanced targets**: a button on any PE device can set an in-game value such as brake bias or TC.
+- **Keyboard macros and a game launcher** can go on any button.
+- **Back views of every wheel** on the Controls tab, for the shifters, levers and rear buttons.
+- **Multi-links tab**: build a multi-link by pressing buttons on the wheel, with every layer shown as a table of
+  game buttons.
+- **Live tab**: every button, axis, encoder and multi-link as you use them.
+- **PE SimEngine Dash Modular**: a new dashboard you set up by clicking it in the Dash configurator, with 7 color
+  palettes, setting pop-ups, flags & incidents, lap summary, relative, track map and more.
+- **Pit limiter styles**: 9 for the Telemetry LEDs and 9 for the MCP MultiBox.
+- **A device's lights can be turned off**, or left to a SimHub LED profile.
+
+### Good to know
+
+- **SimHub asks to enable the new SimEngine plugin** on its first start after the update: turn it on to get the
+  SimEngine page.
+- **Settings have moved to the SimEngine page.** The SimEngine tab on SimHub's Devices page opens it.
+- **Your advanced targets and dash setup move over** by themselves.
+- **PE SimEngine Dash Modular replaces PE SimEngine Dash.** The old dash stays installed, but the Dash configurator
+  sets up the new one, starting from its defaults.
+- **Dashboards made for older versions keep working.**
+
+
 ## v1.3.18 — 2026-10-22
 
 ### Fixes
