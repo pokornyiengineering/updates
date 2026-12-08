@@ -1,8 +1,14 @@
 {
-  "version": "2.0.5",
-  "url": "Plugin/SimEngineSetup-2.0.5.exe",
-  "notes": "A full redesign: every PE device on one SimEngine page, a Cockpit that lights them as one, night mode, an Updates page and the new PE SimEngine Dash Modular.",
+  "version": "2.0.11",
+  "url": "Plugin/SimEngineSetup-2.0.11.exe",
+  "notes": "PE pop-ups over other dashboards, LAP and TIME on the Modular dash, a Wipers status light and car spotters on the LED Brows.",
   "versions": [
+    {
+      "version": "2.0.11",
+      "url": "Plugin/SimEngineSetup-2.0.11.exe",
+      "notes": "PE pop-ups over other dashboards, LAP and TIME on the Modular dash, a Wipers status light and car spotters on the LED Brows.",
+      "commit": "1c166c76ecc0c303132033850e16052c3ea8a878"
+    },
     {
       "version": "2.0.5",
       "url": "Plugin/SimEngineSetup-2.0.5.exe",

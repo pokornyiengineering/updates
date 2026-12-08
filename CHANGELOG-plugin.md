@@ -1,3 +1,33 @@
+## v2.0.11 — 2026-12-08
+
+### New features
+
+- **PE pop-ups over other dashboards.** On a wheel running another dashboard, a change made on a PE device
+  (multi-link layer, bite point, preset, launch control) shows as a short pop-up. Turn it on per device on the
+  Dash tab.
+- **LAP and TIME on the Modular dash's upper bar**, and a new Session section with the laps to go and the session
+  time.
+- **Add a source** in three tabs (Devices, Car, Session info) with one search, and 46 game values for the lower places.
+- **Brake bias on the upper bar** can be moved and removed like any other item, up to 7 items.
+- **Wipers status light** that follows the game's wiper level, with a color per level (LMU, ACC, AC EVO, AC Rally).
+- **Car spotters on the LED Brows**: Sweep fills toward the car's side, Position shows where the car alongside is.
+- **Mouse emulation shows while it is on**: on the Modular dash, as a PE pop-up, and as a status light on the
+  Lights tab.
+
+### Improvements
+
+- **The launch control band** shows the release time next to the bite point.
+- **Adjustments made with Allow always** now show on the Modular dash.
+
+### Fixes
+
+- **The clutch paddles' bite-point adjustment** can be assigned to inputs again.
+
+### Good to know
+
+- **LED brightness belongs to the device now**, not to the preset: switching presets keeps it. Your current
+  brightness stays as it is.
+
 ## v2.0.5 — 2026-12-03
 
 With so many features and settings in the plugin now, we felt the time had come to make the interface friendlier.
